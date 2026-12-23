@@ -1,0 +1,5 @@
+1. open ubuntu
+2. open vs code, connect to wsl using ubuntu distro
+3. navigate to project folder in wsl
+4. enter source .venv/bin/activate to activate the virtual environment
+5. to run the game enter python3 main.py in the folder
